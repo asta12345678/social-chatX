@@ -1,0 +1,46 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body { background: #e5ddd5; }
+
+.auth-box {
+  max-width: 340px; margin: 80px auto; background: white;
+  padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+.auth-box h2 { margin-bottom: 18px; text-align: center; }
+.auth-box input {
+  width: 100%; padding: 10px; margin-bottom: 12px;
+  border: 1px solid #ccc; border-radius: 6px;
+}
+.auth-box button {
+  width: 100%; padding: 10px; background: #25d366; color: white;
+  border: none; border-radius: 6px; font-size: 16px; cursor: pointer;
+}
+.auth-box p { margin-top: 12px; text-align: center; }
+.error { color: red; }
+
+.chat-app { display: flex; height: 100vh; }
+.sidebar { width: 300px; background: white; border-right: 1px solid #ddd; overflow-y: auto; }
+.sidebar-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 15px; background: #075e54; color: white;
+}
+.sidebar-header button { padding: 5px 10px; cursor: pointer; }
+.user-item {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px; border-bottom: 1px solid #eee; cursor: pointer;
+}
+.user-item:hover, .user-item.active { background: #f0f0f0; }
+.online-dot { width: 10px; height: 10px; background: #25d366; border-radius: 50%; }
+
+.chat-window { flex: 1; display: flex; flex-direction: column; }
+.chat-header { padding: 15px; background: #075e54; color: white; }
+.messages { flex: 1; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+.bubble { max-width: 60%; padding: 8px 12px; border-radius: 8px; word-wrap: break-word; }
+.bubble.mine { align-self: flex-end; background: #dcf8c6; }
+.bubble.theirs { align-self: flex-start; background: white; }
+.send-box { display: flex; padding: 10px; background: #f0f0f0; gap: 8px; }
+.send-box input { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 20px; }
+.send-box button {
+  padding: 10px 20px; background: #25d366; color: white;
+  border: none; border-radius: 20px; cursor: pointer;
+}
+.empty { margin: auto; color: #666; }
